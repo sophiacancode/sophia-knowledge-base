@@ -1,16 +1,17 @@
 # System Analysis: Slang Dictionary App
 
-> [!abstract] Overview
-> This document analyses a slang dictionary website/app. It covers **resources**, **interactions**, **categorisation** and **connection display**. Each section ends with an assessment.
+## Overview
+
+This document analyses a slang dictionary website/app. It covers **resources**, **interactions**, **categorisation**, and **connection display**. Sections 4 and 5 end with an assessment.
 
 ## Contents
 
-1. [[#1. Resources]]
-2. [[#2. Interactions]]
-3. [[#3. Sociolinguistic investigation]]
-4. [[#4. Categorisation]]
-5. [[#5. Connection display]]
-6. [[#6. Recommendations]]
+1. [Resources](#1-resources)
+2. [Interactions](#2-interactions)
+3. [Sociolinguistic investigation](#3-sociolinguistic-investigation)
+4. [Categorisation](#4-categorisation)
+5. [Connection display](#5-connection-display)
+6. [Recommendations](#6-recommendations)
 
 ---
 
@@ -27,8 +28,7 @@ Each resource includes:
 - **Example**
 - **Tags**
 
-> [!note]
-> Multiple definitions may be offered for a single headword.
+> **Note:** Multiple definitions may be offered for a single headword.
 
 ### 1.2 Supplementary resources
 
@@ -45,7 +45,7 @@ Each resource includes:
 
 Most people will search for a slang word. The app provides:
 
-- Auto complete
+- Auto-complete
 - Random search
 - Pronunciation playback
 
@@ -75,7 +75,7 @@ Members can rate definitions. Ratings are displayed beside each definition.
 
 ## 3. Sociolinguistic investigation
 
-The website has been investigated as a source of **new language**. However, it is ==not an accurate information source==.
+The website has been investigated as a source of **new language**. However, it is **not an accurate information source**.
 
 > The help section states that ratings indicate public response. They do not represent an assessment of accuracy.
 
@@ -89,8 +89,8 @@ Resources are predominantly indexed in **alphabetical order**. There is a basic 
 
 Browse pages let members find resources starting with particular letters, for example "Words beginning with A". There are **1,153** such pages.
 
-> [!warning] Limitation
-> The index is comprehensive, but it is not an effective way to browse. It includes valid resources along with:
+> **Warning:** The index is comprehensive, but it is not an effective way to browse. It includes valid resources along with:
+>
 > - Names
 > - Special characters
 > - Individual humorous items
@@ -110,7 +110,7 @@ Members can explore further by subject to locate resources. This is a simple for
 
 ### 4.3 Popularity
 
-Definitions for a headword are displayed in order of popularity. The highest rated definition is identified as the **top definition**.
+Definitions for a headword are displayed in order of popularity. The highest-rated definition is identified as the **top definition**.
 
 ### 4.4 Tags
 
@@ -129,7 +129,7 @@ Members can tag resources.
 
 For the target audience, who want to analyse slang rapidly, both search and rating are efficient. People will initially see the most popular definition.
 
-Browsing by letter and subject is not particularly effective. Because rating does not assess accuracy, there is considerable variation in the standard and reliability of resources.
+Browsing by letter and subject is not particularly effective. Rating considers both funniness and popularity, but it does not assess accuracy. Consequently, there is considerable variation in the standard and reliability of resources.
 
 ---
 
@@ -143,8 +143,7 @@ Members can insert internal links within a definition. These can be clicked with
 
 Different definitions for a common headword are displayed on the same page, sequenced by popularity.
 
-> [!info]
-> This is as close as the site comes to formally displaying connections.
+> **Info:** This is as close as the site comes to formally displaying connections.
 
 ### 5.3 Subject connections
 
@@ -164,15 +163,17 @@ Connections exist, but they are not as extensive as those on **Wikipedia**.
 
 - There are no "see also" items.
 - There are no formal connections between synonymous or associated resources.
-- Connections are based largely on self-generated internal links and searching.
+- Connections are therefore based largely on self-generated internal links and searching.
 
 ---
 
 ## 6. Recommendations
 
+> **Tip:** These recommendations are not part of the source description.
+
 - [ ] Add "see also" links between related resources
 - [ ] Add formal links between synonyms
 - [ ] Use more specific subject headings
-- [ ] Filter names, special characters and novelty items out of the alphabetical index
+- [ ] Filter names, special characters, and novelty items out of the alphabetical index
 - [ ] Add an accuracy or verification signal alongside popularity ratings
 - [ ] Give contributors clearer guidance on writing definitions
