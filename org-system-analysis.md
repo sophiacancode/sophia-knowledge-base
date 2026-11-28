@@ -35,7 +35,7 @@ Each resource includes:
 - Words of the Day
 - Subject index
 - Letter index
-- Member-created definition sets
+- User created definition sets
 
 ---
 
@@ -43,9 +43,9 @@ Each resource includes:
 
 ### 2.1 Search
 
-Most people will search for a slang word. The app provides:
+When people search for a slang word. The app provides:
 
-- Auto-complete
+- Auto complete
 - Random search
 - Pronunciation playback
 
@@ -83,7 +83,7 @@ The website has been investigated as a source of **new language**. However, it i
 
 ## 4. Categorisation
 
-Resources are predominantly indexed in **alphabetical order**. There is a basic level of sub-categorisation by subject. **Popularity** is the key categorising factor.
+Resources are indexed in **alphabetical order**. There is a basic level of sub-categorisation by subject. **Popularity** is the key categorising factor.
 
 ### 4.1 Alphabetical index
 
@@ -147,7 +147,7 @@ Different definitions for a common headword are displayed on the same page, sequ
 
 ### 5.3 Subject connections
 
-Main subjects connect to sub-topics, which in turn connect to resources.
+Main subjects connect to sub topics, which in turn connect to resources.
 
 ### 5.4 Alphabetical proximity
 
